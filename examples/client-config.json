@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-benchmark-mcp": {
+      "command": "uv",
+      "args": ["run", "--directory", "/ABSOLUTE/PATH/TO/CHECKOUT", "ai-benchmark-mcp", "--transport", "stdio"]
+    }
+  }
+}

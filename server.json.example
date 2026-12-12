@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.<verified-namespace>/ai-benchmark-mcp",
+  "title": "ai-benchmark-mcp",
+  "description": "Browse current model metadata and exact catalog pricing without unsupported benchmark claims.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/partido-studio-ltd/ai-benchmark-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "<publish-ai-benchmark-mcp-to-pypi-first>",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
